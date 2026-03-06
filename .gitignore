@@ -31,3 +31,7 @@ __pycache__/
 
 # jetbrains
 .idea
+
+.metaflow
+
+# benchmark/ removed from ignore: benchmark scripts committed for Issue 4
